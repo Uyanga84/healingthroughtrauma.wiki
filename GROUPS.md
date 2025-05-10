@@ -1,0 +1,6 @@
+6-weeks Men's Cultivating Self-Leadership group
+This six-week online group course is designed for adult men new to Internal Family Systems (IFS). The program introduces core IFS concepts and practices with an emphasis on cultivating self-leadership—helping participants connect with their confident, compassionate inner leader. Weekly 2-hour live Zoom. Guided. Focus on unblending from anger and other protective parts. Start Date: TBD, Cost: $50/session. 
+
+
+6-weeks Women's Cultivating Self-Leadership group
+Are you tired of always putting others first? Do you struggle with people-pleasing, guilt, or losing yourself in your relationships? This 6-week online group is designed for adult women who are ready to reconnect with their true selves and step into confident, compassionate leadership from within. Grounded in the Internal Family Systems (IFS) model, this group offers a safe and supportive space. Weekly 2-hour live Zoom. Guided. Focus on unblending from guilt, shame, and self-sacrificing patterns. Ideal for women new to IFS. Start Date: TBD, Cost: $50/session. 
